@@ -101,12 +101,10 @@ Hier is de code die de pagina forward naar het inloggen. Helaas kreeg ik dit stu
         window.location = "/";
     }, 5000)
 ```
-![Successvol account aangemaakt]<img src="https://user-images.githubusercontent.com/112959221/230094598-14f9b0bb-340c-4df4-b8ac-2de52437e1ec.png" height=300px)
 
-
-
+![succes](https://user-images.githubusercontent.com/112959221/230161418-839991f7-1236-47eb-a918-8a431ebd7d6a.png)
 
 ## Bronnen
-* [Developer Mozilla](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)
-* [Javascriptutorial](https://www.javascripttutorial.net/javascript-fetch-api/)
+* [Bcrypt Module](https://www.npmjs.com/package/bcrypt)
+* [Mongoose Schemes](https://mongoosejs.com/docs/guide.html)
 
