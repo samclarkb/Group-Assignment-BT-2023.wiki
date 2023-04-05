@@ -43,4 +43,7 @@ Tot slot wil je dat de functie in werking wordt gezet doormiddel van een addeven
 ```
 form.forEach(button => button.addEventListener('click', likeHandler));
 ```
+## Bronnen
+* [Developer Mozilla](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)
+* [Javascriptutorial](https://www.javascripttutorial.net/javascript-fetch-api/)
 
