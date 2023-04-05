@@ -1,5 +1,6 @@
 Voorafgaand het project hebben we een paar afspraken gemaakt over hoe we de code vormgeven.
 
+## JS/EJS
 * We schrijven es6, dit houdt in dat we arrow functions schrijven en geen gebruik maken van _var_.
 
 ```js
@@ -20,3 +21,7 @@ console.log('do something')
 ```
 * We schrijven functies, variabelen en bestandsnamen allemaal in cammelCase, dus we maken geen gebruik van dashes of underscores 
 * Alle helper functions voor de client side staan allemaal in de script.js file
+
+---
+
+## CSS
