@@ -15,7 +15,6 @@ Hiervoor ging ik kijken naar de Spotify API en of die goed was te implementeren 
     })
     }
     changeSong(spotifyUrl)
-
 De bovenstaande code is de setup voor het frame. Hier wordt dat element en de aangegeven Spotify URL eerst uit de pagina gehaald. <br>
 Vervolgens wordt de URL toegevoegd aan de OEmbed van Spotify en wordt hier data opgevraagd dmv Fetch. Uit deze data wordt de Embed code in de html van het opgehaald frame element gezet.
 
