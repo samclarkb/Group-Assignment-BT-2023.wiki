@@ -38,7 +38,9 @@ Voorbeeld:
         </ul>
     </div>
 </main>
+```
 
+```
 //CSS
 main{
     //code
