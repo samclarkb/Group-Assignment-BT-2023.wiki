@@ -1,0 +1,5 @@
+- https://blog.hubspot.com/website/gzip-compression
+- https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching
+- https://blog.logrocket.com/9-tricks-eliminate-render-blocking-resources/
+- https://blog.logrocket.com/9-tricks-eliminate-render-blocking-resources/
+- https://kinsta.com/blog/minify-javascript/
