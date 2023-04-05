@@ -1,5 +1,6 @@
 Voorafgaand het project hebben we een paar afspraken gemaakt over hoe we de code vormgeven.
 ## HTML
+Voor HTML hielden wij het best beperkt als je naar de regels kijkt, dit omdat er niet al te veel nieuwe HTML nodig was om te schrijven.
 * Alles goed nesten
 * Minimaal aantal div'jes gebruiken
 * Duidelijke classes/names geven aan de betreffende elementen
