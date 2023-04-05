@@ -1,4 +1,8 @@
 Voorafgaand het project hebben we een paar afspraken gemaakt over hoe we de code vormgeven.
+## HTML
+* Alles goed nesten
+* Minimaal aantal div'jes gebruiken
+* Duidelijke classes/names geven aan de betreffende elementen
 
 ## JS/EJS
 * We schrijven es6, dit houdt in dat we arrow functions schrijven en zo min mogelijk gebruik maken van _var_.
