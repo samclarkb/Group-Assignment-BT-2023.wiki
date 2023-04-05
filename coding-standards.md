@@ -19,4 +19,4 @@ console.log('do something')
 }
 ```
 * We schrijven functies, variabelen en bestandsnamen allemaal in cammelCase, dus we maken geen gebruik van dashes of underscores 
-* Alle helper functions voor de client side, staan allemaal in de script.js file
+* Alle helper functions voor de client side staan allemaal in de script.js file
