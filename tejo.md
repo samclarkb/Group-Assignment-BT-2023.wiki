@@ -9,7 +9,7 @@ Doormiddel van een fetch api kan je http request sturen naar de server. Fetch is
 
 ## Fetch api van toepassing.
 Dit is de code in ejs waarin een input een class, naam, type en value meekrijgt.
-``
+```
 					<input
 					class="likeButton"
 						id="<%= data[i]._id %>"
@@ -17,7 +17,7 @@ Dit is de code in ejs waarin een input een class, naam, type en value meekrijgt.
 						type="submit"
 						value="<%= data[i]._id %>"
 					/>
-``
+```
 Als eerste moet je alle like buttons dezelfde class geven zodat die gevonden kunnen worden door een queryselector all.
 `const form = document.querySelectorAll('.likeButton')`.
 Hierna maakt de gebruiker een async functie waarin er gebruik wordt gemaakt van een prefentdefault wat ervoor zorgt dat de pagina niet refresht. 
