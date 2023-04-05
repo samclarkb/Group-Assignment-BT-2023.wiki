@@ -1,7 +1,7 @@
 Voorafgaand het project hebben we een paar afspraken gemaakt over hoe we de code vormgeven.
 
 ## JS/EJS
-* We schrijven es6, dit houdt in dat we arrow functions schrijven en geen gebruik maken van _var_.
+* We schrijven es6, dit houdt in dat we arrow functions schrijven en zo min mogelijk gebruik maken van _var_.
 
 ```js
 // Wrong
