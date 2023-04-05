@@ -12,7 +12,7 @@
 * [Progressive Enhancement](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/progressive-enhancement)
 
 ## Individual Topics
-* [Tejo](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/tejo)
+* [Tejo - Fetch API](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/tejo)
 * [Fayaaz](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/fayaaz)
 * [Yeliz](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/Yeliz)
 * [Sam - Favorieten](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/Sam---Favorieten)
