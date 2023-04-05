@@ -1,6 +1,6 @@
 ## Concept
 * [Ideas & Concept](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/concept)
-* [Job Stories](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/story)
+* [Job Stories](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/Job-Stories)
 * [Requirements](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/requirements)
 * [Design & Styling](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/design)
 
