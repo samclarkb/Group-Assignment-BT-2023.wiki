@@ -6,3 +6,8 @@ Er was een probleem dat als iemand iets toevoegt aan zijn/haar favorieten de pag
 
 ## Wat is Fetch Api
 Doormiddel van een fetch api kan je http request sturen naar de server. Fetch is eigenlijker een makkelijkere te gebruiken van de XMLHttpRequest. Omdat het gebruikt maakt van promises. Een fetch doormiddel van een fetch api kan je een request versturen en een response lezen.
+
+## Fetch api van toepassing.
+Als eerste moet je alle like buttons dezelfde class geven zodat die gevonden kunnen worden door een queryselector all.
+`const form = document.querySelectorAll('.likeButton')`
+
