@@ -25,3 +25,35 @@ console.log('do something')
 ---
 
 ## CSS
+Voor CSS hebben ook een aantal regels opgesteld:
+* Werk van boven naar beneden zoals het in html genest staat
+Voorbeeld:
+```
+//HTML
+<main>
+    <div>
+        <ul>
+            <li>
+            </li>
+        </ul>
+    </div>
+</main>
+
+//CSS
+main{
+    //code
+}
+
+main div {
+    //code
+}
+
+main div ul{
+    //code
+}
+
+main div ul li{
+    //code
+}
+```
+
