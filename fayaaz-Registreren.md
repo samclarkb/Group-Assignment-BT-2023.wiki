@@ -47,38 +47,38 @@ module.exports = { Users }
 ###Stap 3- Begin met de Email-duplicate check:
 De variabelen worden vastgesteld 
 ``` js
-                const checkUser = await Users.find({ Email: req.body.email })
-		const uname = checkUser['Username']
+const checkUser = await Users.find({ Email: req.body.email })
+const uname = checkUser['Username']
 ```
 De eerste fase checkt of het emailadres al is geregistreerd of niet. Zo ja, geef een error
-```
-		Users.findOne({ Email: req.body.email }, async function (err, result) {
-			if (err) throw err
-			if (result) {
-				// doe hier iets om te melden dat het e-mailadres al in gebruik is
-				console.log('email komt al voor')
-				res.render('register', {
-					errorMessage: 'Email al in gebruik',
-					errorClass: 'errorLogin',
-				})
-			}
+``` js
+Users.findOne({ Email: req.body.email }, async function (err, result) {
+	if (err) throw err
+	if (result) {
+		// doe hier iets om te melden dat het e-mailadres al in gebruik is
+		console.log('email komt al voor')
+		res.render('register', {
+			errorMessage: 'Email al in gebruik',
+			errorClass: 'errorLogin',
+		})
+	}
 ```
 
 ###Stap 4- Stuur de ingevulde info naar de database en Hash het wachtwoord:
 ``` js
 else {
 // als de email niet in gebruik is, voor onderstaande commando uit
-				const hashedPwd = await bcrypt.hash(req.body.password, saltRounds)
-				Users.insertMany([
-					{
-						Username: req.body.username,
-						Password: hashedPwd,
-						Email: req.body.email,
-						Profilepic: { data: req.file.filename, contentType: 'image/png' },
-					},
-				]).then(() => console.log('user saved'))
-				res.redirect('register-succes')
-			}
+const hashedPwd = await bcrypt.hash(req.body.password, saltRounds)
+	Users.insertMany([
+	{
+		Username: req.body.username,
+		Password: hashedPwd,
+		Email: req.body.email,
+		Profilepic: { data: req.file.filename, contentType: 'image/png' },
+	},
+	]).then(() => console.log('user saved'))
+	res.redirect('register-succes')
+	}
 ```
 ###Stap 5- Krijg je feedback over je taak.
 Dit is de code van de EJS template
