@@ -10,6 +10,7 @@
 
 ## Client-Side
 * [Progressive Enhancement](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/progressive-enhancement)
+* [Performance] (https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/Performance)
 
 ## Individual Topics
 * [Tejo - Fetch API](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/tejo)
