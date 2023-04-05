@@ -15,7 +15,7 @@
 * [Tejo](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/tejo)
 * [Fayaaz](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/fayaaz)
 * [Yeliz](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/Yeliz)
-* [Sam](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/sam)
+* [Sam - Favorieten](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/sam)
 * [Niels](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/Niels)
 * [Stephan](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/stephan)
 
