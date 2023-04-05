@@ -16,7 +16,7 @@
 * [Fayaaz](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/fayaaz)
 * [Yeliz](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/Yeliz)
 * [Sam - Favorieten](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/Sam---Favorieten)
-* [Niels - Update Profile](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/Niels)
+* [Niels - Update Profile](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/Niels---Update-Page)
 * [Stephan - Spotify API/Embed](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/Stephan---Spotify-API-Embed)
 
 ## Meta
