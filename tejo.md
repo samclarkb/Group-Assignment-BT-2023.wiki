@@ -8,7 +8,7 @@ Er was een probleem dat als iemand iets toevoegt aan zijn/haar favorieten de pag
 Doormiddel van een fetch api kan je http request sturen naar de server. Fetch is eigenlijker een makkelijkere te gebruiken van de XMLHttpRequest. Omdat het gebruikt maakt van promises. Een fetch doormiddel van een fetch api kan je een request versturen en een response lezen.
 
 ## Fetch api van toepassing.
-Dit is de code in ejs waarin een input een class, naam, type en value meekrijgt.
+Dit is de code in ejs waarin een input een class, id naam, type en value meekrijgt.
 ```
 					<input
 					class="likeButton"
@@ -21,4 +21,26 @@ Dit is de code in ejs waarin een input een class, naam, type en value meekrijgt.
 Als eerste moet je alle like buttons dezelfde class geven zodat die gevonden kunnen worden door een queryselector all.
 `const form = document.querySelectorAll('.likeButton')`.
 Hierna maakt de gebruiker een async functie waarin er gebruik wordt gemaakt van een prefentdefault wat ervoor zorgt dat de pagina niet refresht. 
+```
+	event.preventDefault() 
+```
+Vervolgens maakt je een const waarin je een string maakt met de value waarna je een object maakt met de property new like en de value van de like button.
+```
+	 const { value } = event.currentTarget 
+	 const likeValue = { newLike: value } 
+```
+Daarna wil je het naar versturen doormiddel van een fetch dit doe je doormiddel van een post response. Ook wil je het versturen als een json dus dat wordt gedaan door een json.stringfy. Tot slot wil je dat de variable van de response returned wordt.
+```
+	const response = await fetch(`/favorites${value}`,
+	 { method: 'POST', headers: {
+		 'Content-Type': 'application/json' 
+		},
+		body: JSON.stringify(likeValue) }) 
+		return response
+	};
+```
+Tot slot wil je dat de functie in werking wordt gezet doormiddel van een addeventlistener.
+```
+form.forEach(button => button.addEventListener('click', likeHandler));
+```
 
