@@ -15,7 +15,7 @@
 ## Individual Topics
 * [Tejo - Fetch API](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/tejo)
 * [Fayaaz - Registreren en Hashen](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/fayaaz-Registreren)
-* [Yeliz](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/Yeliz---Inloggen)
+* [Yeliz - Inloggen](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/Yeliz---Inloggen)
 * [Sam - Favorieten](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/Sam---Favorieten)
 * [Niels - Update Profile](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/Niels---Update-Page)
 * [Stephan - Spotify API/Embed](https://github.com/samclarkb/Group-Assignment-BT-2023/wiki/Stephan---Spotify-API-Embed)
