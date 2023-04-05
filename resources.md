@@ -3,3 +3,5 @@
 - https://blog.logrocket.com/9-tricks-eliminate-render-blocking-resources/
 - https://blog.logrocket.com/9-tricks-eliminate-render-blocking-resources/
 - https://kinsta.com/blog/minify-javascript/
+- https://developer.spotify.com/documentation/embeds/tutorials/using-the-oembed-api
+- https://developer.spotify.com/documentation/web-api
