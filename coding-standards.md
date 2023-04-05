@@ -1,4 +1,6 @@
-Voorafgaand het project hebben we een paar afspraken gemaakt over hoe we de code vormgeven.
+# Coding Standards
+Voorafgaand het project hebben we een paar afspraken gemaakt over hoe we de code vormgeven. Dit doen wij om de verschillen in manier van coderen willen beperken zodat de leesbaarheid goed blijft voor eventueel andere programmeurs die dit project over willen nemen/verbeteren.
+
 ## HTML
 Voor HTML hielden wij het best beperkt als je naar de regels kijkt, dit omdat er niet al te veel nieuwe HTML nodig was om te schrijven.
 * Alles goed nesten
