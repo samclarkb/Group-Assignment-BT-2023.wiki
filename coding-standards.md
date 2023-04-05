@@ -26,6 +26,8 @@ console.log('do something')
 
 ## CSS
 Voor CSS hebben ook een aantal regels opgesteld:
+
+* Categoriseer de css per pagina
 * Werk van boven naar beneden zoals het in html genest staat
 Voorbeeld:
 ```
@@ -58,4 +60,4 @@ main div ul li{
     //code
 }
 ```
-
+Dit zorgt er voor dat wij makkelijk door onze css heen kunnen zonder dat wij overzicht kwijt raken en geen idee meer hebben waar wat staat.
