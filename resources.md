@@ -1,4 +1,5 @@
 - https://blog.hubspot.com/website/gzip-compression
+- https://blog.devgenius.io/gzip-compression-with-node-js-cc3ed74196f9
 - https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching
 - https://blog.logrocket.com/9-tricks-eliminate-render-blocking-resources/
 - https://blog.logrocket.com/9-tricks-eliminate-render-blocking-resources/
