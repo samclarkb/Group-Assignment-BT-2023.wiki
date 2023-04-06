@@ -6,17 +6,17 @@ Hiervoor ging ik kijken naar de Spotify API en of die goed was te implementeren 
 ## Setup
 
 ```javascript
-    const frame = document.getElementById('embed-frame')
-    const spotifyUrl = document.getElementById('spotifyUrl').value
+const frame = document.getElementById('embed-frame')
+const spotifyUrl = document.getElementById('spotifyUrl').value
 
-    const changeSong = async url => {
-	fetch(`https://open.spotify.com/oembed?url=${url}`)
-	    .then(response => response.json())
-	    .then(data => {
-	        frame.innerHTML = data.html
+const changeSong = async url => {
+fetch(`https://open.spotify.com/oembed?url=${url}`)
+    .then(response => response.json())
+    .then(data => {
+    frame.innerHTML = data.html
     })
-    }
-    changeSong(spotifyUrl)
+}
+changeSong(spotifyUrl)
 ```
 
 De bovenstaande code is de setup voor het frame. Hier wordt dat element en de aangegeven Spotify URL eerst uit de pagina gehaald. <br>
