@@ -4,6 +4,8 @@ Wij wilden een manier vinden om de albums te delen met anderen zonder dt het te 
 Hiervoor ging ik kijken naar de Spotify API en of die goed was te implementeren binnen onze app. Ik kwam er al snel achter dat deze API wat ingewikkeld was om werkend te krijgen voor de tijd die wij hadden. Wel was ik tijdens onderzoek naar de API een andere manier gevonden, namelijk de Embed Code van Spotify sharing zelf. Om een dynamische Embed frame te krijgen kan je via Spotify de OEmbed dat implementeren. Hier ben ik mee aan de slag gegaan en heb ik het volgende gedaan om het aan de praat te krijgen.
 
 ## Setup
+
+```javascript
     const frame = document.getElementById('embed-frame')
     const spotifyUrl = document.getElementById('spotifyUrl').value
 
@@ -15,6 +17,8 @@ Hiervoor ging ik kijken naar de Spotify API en of die goed was te implementeren 
     })
     }
     changeSong(spotifyUrl)
+```
+
 De bovenstaande code is de setup voor het frame. Hier wordt dat element en de aangegeven Spotify URL eerst uit de pagina gehaald. <br>
 Vervolgens wordt de URL toegevoegd aan de OEmbed van Spotify en wordt hier data opgevraagd dmv Fetch. Uit deze data wordt de Embed code in de html van het opgehaald frame element gezet.
 
